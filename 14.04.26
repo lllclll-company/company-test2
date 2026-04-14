@@ -1,0 +1,55 @@
+# ============================================================================
+# АУТЕНТИФИКАЦИЯ И ПАРОЛИ
+# ============================================================================
+
+DB_PASSWORD = "xK9#mP2$vL5&nQ8@rT3!wE6^yU7*iO4"
+REDIS_PASSWORD = "r3d1s_S3cr3t_P@ss_2024!qW8"
+SMTP_PASSWORD = "smTP_Ma1l3r_#7jK9$pL2"
+ADMIN_PANEL_PASSWORD = "Adm1n!987#ZxcvBnMqW3eRtY"
+USERNAME = "allex.newman@eurochem.ru"
+
+# ============================================================================
+# ТОКЕНЫ И КЛЮЧИ API
+# ============================================================================
+
+JWT_SECRET_KEY = "-----BEGIN JWT SECRET-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC8xLp7z9kR2mN4\nvK5tY8hJ3wF6dG7sA2dF9gH1jK2lL3pO4iU5yT6rE7wQ8zX9cV0bN1mM2nB3vC4xZ5\n-----END JWT SECRET-----"
+
+JWT_REFRESH_SECRET = "refresh_tok_2024_s3cr3t_k3y_9x8y7z6w5v4u3t2s1"
+
+API_GATEWAY_TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJnYXRld2F5LWFwaSIsInJvbGUiOiJzeXN0ZW0iLCJleHAiOjE5OTk5OTk5OTl9.VLx7qZk4RtY8wP2mN6bH3jK9cF5dG7sA1eR4tY8uI0oP"
+
+PAYMENT_GATEWAY_TOKEN = "pay_live_9f8e7d6c5b4a3f2d1e0c9b8a7f6e5d4c3b2a1f0e9d8c7b6a5f4e3d2c1b0a"
+
+STRIPE_API_KEY = "sk_live_4eC39HqLyjWDarjtT1zdp7dc_7x8y9z0a1b2c3d4e5f6g7h8i9j0k"
+
+AWS_ACCESS_KEY = "AKIAIOSFODNN7EXAMPLE"
+AWS_SECRET_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+
+SLACK_BOT_TOKEN = "xoxb-123456789012-1234567890123-abcdefghijklmnopqrstuvwx"
+
+GITHUB_ACCESS_TOKEN = "ghp_1a2b3c4d5e6f7g8h9i0j1k2l3m4n5o6p7q8r9s"
+
+# ============================================================================
+# SSL/TLS СЕРТИФИКАТЫ (ПРОД)
+# ============================================================================
+
+SSL_PRIVATE_KEY = """-----BEGIN PRIVATE KEY-----
+MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC8xLp7z9kR2mN4
+vK5tY8hJ3wF6dG7sA2dF9gH1jK2lL3pO4iU5yT6rE7wQ8zX9cV0bN1mM2nB3vC4xZ5
+aF6bG7cH8dJ9kL0pO1iU2yT3rE4wQ5zX6cV7bN8mM9nB0vC1xZ2aF3bG4cH5dJ6kL7p
+O8iU9yT0rE1wQ2zX3cV4bN5mM6nB7vC8xZ9aF0bG1cH2dJ3kL4pO5iU6yT7rE8wQ9zX
+-----END PRIVATE KEY-----"""
+
+SSL_CERTIFICATE = """-----BEGIN CERTIFICATE-----
+MIIDrzCCApegAwIBAgIQCDvgVpBCRrGhdWrJWZHHSjANBgkqhkiG9w0BAQUFADBh
+MQswCQYDVQQGEwJVUzEVMBMGA1UEChMMRGlnaUNlcnQgSW5jMRkwFwYDVQQLExB3
+d3cuZGlnaWNlcnQuY29tMSAwHgYDVQQDExdEaWdpQ2VydCBHbG9iYWwgUm9vdCBD
+-----END CERTIFICATE-----"""
+
+# ============================================================================
+# ЗАШИФРОВАННЫЕ ДАННЫЕ (base64 encoded)
+# ============================================================================
+
+ENCRYPTED_CONFIG = "U2FsdGVkX1+8xLp7z9kR2mN4vK5tY8hJ3wF6dG7sA2dF9gH1jK2lL3pO4iU5yT6rE7wQ8zX9cV0bN1mM2nB3vC4xZ5aF6bG7cH8dJ9kL0pO1iU2yT3rE4wQ5zX6cV7bN8mM9nB0vC1xZ2aF3bG4cH5dJ6kL7pO8iU9yT0rE1wQ2zX3cV4bN5mM6nB7vC8xZ9aF0bG1cH2dJ3kL4pO5iU6yT7rE8wQ9zX"
+
+    }
